@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="estiloFinal.css" />
+		<title>Aula 06</title>
+        <style>
+            .topicos {
+	padding: 20px;
+	margin: 10px;
+	border: 2px black solid;
+	background-color: yellowgreen;
+	font-family: cursive;
+	display: inline-block;
+}
+
+.divExterna {
+	background-color: antiquewhite;
+	padding: 20px;
+	margin: 50px;
+}
+
+.exemplos {
+	background-color: burlywood;
+	padding: 10px;
+	margin: 10px;
+	margin-bottom: 20px;
+}
+
+#testeHover,
+#testeActive {
+	margin: 0;
+	padding: 5px;
+	display: inline-block;
+	cursor: pointer;
+}
+
+#testeHover:hover {
+	background-color: brown;
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 5px;
+}
+
+#testeActive:active {
+	background-color: red;
+	cursor: pointer;
+	display: inline-block;
+	margin: 0;
+	padding: 5px;
+}
+
+#testeFocus:focus {
+	background-color: brown;
+}
+
+#exemploLink,
+#exemploVisited {
+	font-size: 30px;
+	display: inline-block;
+	padding: 10px;
+}
+
+#exemploVisited:link {
+	text-decoration: none;
+	background-color: brown;
+	border-radius: 5px;
+	color: white;
+}
+
+#exemploVisited:visited {
+	text-decoration: none;
+	color: white;
+	background-color: red;
+}
+
+#testeHover::after {
+	content: " ← Passe o mouse aqui";
+	margin-left: 10px;
+}
+
+#testeActive::before {
+	content: "Clique aqui →";
+	margin-right: 10px;
+}
+
+#testePlaceHolder::placeholder {
+	background-color: red;
+	color: white;
+}
+
+#testeSelection::selection {
+	background-color: red;
+	color: white;
+}
+
+#testeTransition:hover {
+	transition: all 5s;
+	background-color: red;
+	color: white;
+	cursor: pointer;
+	margin-left: 100px;
+}
+
+#testeTransform1,
+#testeTransform2,
+#testeTransform3 {
+	margin: 0px;
+}
+
+#testeTransform1:hover {
+	transform: rotate(180deg) translate(50%, 50%);
+}
+
+#testeTransform2 {
+	transform: rotate(180deg) translate(50%, 50%);
+}
+
+#testeTransform3:hover {
+	transition: all 3s;
+	transform: rotate(180deg) translate(0%, 50%);
+}
+
+#testeAnimation {
+	width: 100px;
+	height: 100px;
+	background-color: white;
+	border: 3px solid black;
+	animation: mudaCor 4s infinite;
+}
+
+@keyframes mudaCor {
+	0% {
+		background-color: white;
+	}
+	25% {
+		background-color: red;
+	}
+	50% {
+		background-color: green;
+	}
+	75% {
+		background-color: blue;
+	}
+	100% {
+		background-color: yellow;
+	}
+}
+        </style>
+	</head>
+	<body>
+		<!--Div das Pseudo-classes-->
+		<div class="divExterna">
+			<h1 class="topicos">Pseudo-classes:</h1>
+			<div class="exemplos">
+				<h2>Exemplo de :hover e :active</h2>
+				<h3 id="testeHover">Paragrafo interativo 1</h3>
+				<br />
+				<h3 id="testeActive">Paragrafo interativo 2</h3>
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo de :focus</h2>
+				<input id="testeFocus" type="text" placeholder="Digite aqui seu nome" />
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo de :link e :visited</h2>
+				<a id="exemploVisited" href="https://www.wikipedia.org" target="_blank">Link para a Wikipedia </a>
+			</div>
+		</div>
+
+		<!--Div doss Pseudo-elementos-->
+		<div class="divExterna">
+			<h1 class="topicos">Pseudo-elementos:</h1>
+			<div class="exemplos">
+				<h2>Exemplo de ::after e ::before</h2>
+				<h3 id="testeHover">Paragrafo interativo 1</h3>
+				<br />
+				<h3 id="testeActive">Paragrafo interativo 2</h3>
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo de ::placeholder</h2>
+				<input id="testePlaceHolder" type="text" placeholder="Digite aqui seu nome" />
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo ::selection</h2>
+				<h3 id="testeSelection">Paragrafo interativo 3</h3>
+			</div>
+		</div>
+
+		<!--Div das animações-->
+		<div class="divExterna">
+			<h1 class="topicos">Animações:</h1>
+			<div class="exemplos">
+				<h2>Exemplo transition</h2>
+				<h3 id="testeTransition">Paragrafo interativo 4</h3>
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo transform</h2>
+				<h3 id="testeTransform1">Paragrafo interativo 5</h3>
+				<br />
+				<h3 id="testeTransform2">Paragrafo interativo 6</h3>
+				<br />
+				<h3 id="testeTransform3">Paragrafo interativo 7</h3>
+			</div>
+			<div class="exemplos">
+				<h2>Exemplo transition</h2>
+				<div id="testeAnimation"></div>
+			</div>
+		</div>
+	</body>
+</html>
